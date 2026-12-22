@@ -40,7 +40,7 @@ For each shot:
 
 **V4 prompting update.** Generate and inspect the starting image before animating. Write visual direction that matches the selected image, in a flowing present-tense paragraph. Describe one main action and one camera move per beat, with clear cause and effect and the resulting pose. For a change of shot, use “Hard cut to a [shot type]” in prose; no timestamps or labelled shot blocks. Keep the existing shot tag for production tracking, but match generated clips by job/asset ID and creation time as well: v4 rewriting may change displayed names. Repeat necessary identity, outfit, style, location and voice descriptions in each independent clip. Images and image-to-video prompts may be rewritten even when enhancement is off; inspect results instead of assuming exact words reach the model.
 
-For realistic people describe a real photograph, appropriate camera and lighting, natural skin texture and fabric detail. Keep Creative mode off for realistic images. For speaking close-ups prefer a stable camera and a sharp, in-focus face. Name the speaker, delivery, language and exact quoted words, repeat that character's voice description, and keep lines short. For silent action explicitly request no dialogue or voices while retaining the workflow's sound effects. These are guidance from small dev tests, not a quality guarantee.
+For speaking close-ups prefer a stable camera and a sharp, in-focus face. Name the speaker, delivery, language and exact quoted words, repeat that character's voice description, and keep lines short. For silent action explicitly request no dialogue or voices while retaining the workflow's sound effects. These are guidance from small dev tests, not a quality guarantee.
 
 
 ### Mock Documentary only

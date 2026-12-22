@@ -1,6 +1,6 @@
 # Changes for v1.4.0-rc1 — VideoExpress 4.0
 
-Updated realistic image and image-to-video prompting, single-image selection and reference controls. Based on the supplied December 2026 support changelog and small dev observations. Existing story formats, shot planning, audio, editing and delivery are retained. Complete v4 production validation is pending.
+Retained the original image-prompt guidance and updated image-to-video prompting, single-image selection and reference controls. Based on the supplied December 2026 support changelog and small dev observations. Existing story formats, shot planning, audio, editing and delivery are retained. Complete v4 production validation is pending.
 
 # Changelog
 
