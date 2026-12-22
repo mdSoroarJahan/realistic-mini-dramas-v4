@@ -1,5 +1,7 @@
 # Changes for v1.4.0-rc1 — VideoExpress 4.0
 
+- Added recurring location and background landmark guidance to scene image prompts and image checks, while keeping plain backgrounds for character reference portraits.
+
 Retained the original image-prompt guidance and updated image-to-video prompting, single-image selection and reference controls. Based on the supplied December 2026 support changelog and small dev observations. Existing story formats, shot planning, audio, editing and delivery are retained. Complete v4 production validation is pending.
 
 # Changelog
