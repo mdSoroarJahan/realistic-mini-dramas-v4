@@ -49,4 +49,4 @@ The app steps were checked in a small full run in the live app on 2026-12-18 (a 
 
 ## Scene surroundings
 
-For each recurring location, keep a fixed place and landmark line, time and lighting; repeat it in scene image prompts. Make the relevant background visible when the planned framing permits, checking the selected image before animation. Plain neutral backgrounds are for character references only. Retry a missing required setting within the playbook limits and report unresolved mismatches.
+Choose each scene's setting from the story; different locations have different appropriate backgrounds. For each recurring location, keep a fixed place and landmark line, time and lighting; repeat it only in image prompts set in that location. Make the relevant background visible when the planned framing permits, checking the selected image before animation. Plain neutral backgrounds are for character references only. Retry a missing required setting within the playbook limits and report unresolved mismatches.
