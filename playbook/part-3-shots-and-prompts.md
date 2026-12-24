@@ -40,7 +40,7 @@ For each shot:
 
 **V4 prompting update.** Generate and inspect the starting image before animating. Write visual direction that matches the selected image, in a flowing present-tense paragraph. Describe one main action and one camera move per beat, with clear cause and effect and the resulting pose. For a change of shot, use “Hard cut to a [shot type]” in prose; no timestamps or labelled shot blocks. Keep the existing shot tag for production tracking, but match generated clips by job/asset ID and creation time as well: v4 rewriting may change displayed names. Repeat necessary identity, outfit, style, location and voice descriptions in each independent clip. Images and image-to-video prompts may be rewritten even when enhancement is off; inspect results instead of assuming exact words reach the model.
 
-For speaking close-ups prefer a stable camera and a sharp, in-focus face. Name the speaker, delivery, language and exact quoted words, repeat that character's voice description, and keep lines short. For silent action explicitly request no dialogue or voices while retaining the workflow's sound effects. These are guidance from small dev tests, not a quality guarantee.
+For speaking close-ups prefer a stable camera and a sharp, in-focus face. Name the speaker, delivery, language and exact quoted words, paste that character's exact VOICE ANCHOR after their name, and keep lines short. For silent action explicitly request no dialogue or voices while retaining the workflow's sound effects. These are guidance from small dev tests, not a quality guarantee.
 
 
 ### Mock Documentary only
@@ -52,7 +52,7 @@ Use Section 2's upper-body framing rule. Keep the opening image an instant befor
 ```
 
 ```
-S[##] — [cue]. Use the supplied image as the opening frame. [Style tag] Continue [physical action]. As [contact], only [name, voice] says “[line]” to [partner], [delivery]. On “[word]” [small change]. [Silent partner] tries to [specific task], [visible evidence]. [Operator response]. Finish on [new state]. Match the still and keep other lips still. Close clear speech over [continuous ambience and one practical sound]. No music. No subtitles. No on-screen text.
+S[##] — [cue]. Use the supplied image as the opening frame. [Style tag] Continue [physical action]. As [contact], only [name] ([VOICE ANCHOR, exact]) says “[line]” to [partner], [delivery]. On “[word]” [small change]. [Silent partner] tries to [specific task], [visible evidence]. [Operator response]. Finish on [new state]. Match the still and keep other lips still. Close clear speech over [continuous ambience and one practical sound]. No music. No subtitles. No on-screen text.
 ```
 
 Omit the speech cues on silent clips and specify no speech. Example direction for a missed memory — on touching the coat pocket she starts to name the station. She finds the ticket, sees a different colour and lets the sentence go. The operator holds both faces. If an actor laughs on cue, give them a fact to verify and hold until their eyes settle.
@@ -69,7 +69,7 @@ Show the character already in motion or mid-emotion. No neutral standing poses. 
 
 #### Video prompt = what happens in the clip
 ```
-S[##] — [3–6 word shot cue]. Use the supplied image as the opening frame. [Style tag] Motion starts on the very first frame: no static opening, no slow start, no fade-in. [Camera: fast push-in / handheld follow / whip pan / snap zoom / locked]. [Character name and visible traits] [one clear, decisive action, consistent with the opening image]. [If dialogue:] [Name] says in [language], [tone and voice description]: "[line, max 8 words]". Only [Name] speaks; everyone else keeps their mouth closed. The action resolves clearly; keep the camera and subject aligned with the opening frame. Keep faces, hair, outfits and props identical to the start image. Sound: [1–2 punchy sound effects], [ambience]. No music. No subtitles. No on-screen text.
+S[##] — [3–6 word shot cue]. Use the supplied image as the opening frame. [Style tag] Motion starts on the very first frame: no static opening, no slow start, no fade-in. [Camera: fast push-in / handheld follow / whip pan / snap zoom / locked]. [Character name and visible traits] [one clear, decisive action, consistent with the opening image]. [If dialogue:] [Name] ([VOICE ANCHOR, exact]) says in [language], [delivery for this line]: "[line, max 8 words]". Only [Name] speaks; everyone else keeps their mouth closed. The action resolves clearly; keep the camera and subject aligned with the opening frame. Keep faces, hair, outfits and props identical to the start image. Sound: [1–2 punchy sound effects], [ambience]. No music. No subtitles. No on-screen text.
 ```
 
 #### Standard pacing rules
