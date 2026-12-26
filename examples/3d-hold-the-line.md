@@ -56,22 +56,22 @@ Stylized 3D animated feature-film look, soft rounded character design, big expre
 
 | Shot | Role | Framing | Dialogue | Manual Video Length | Trim target |
 |---|---|---|---|---|---|
-| S01 | HOOK | medium close-up | JUNE: "They're coming up the road." | 5 s | keep ~3.8 s |
+| S01 | HOOK | medium close-up | JUNE: "They're coming up the road." | 5 s | keep ~4.7 s (start trim only) |
 | S02 | Escalation | medium | none | 4 s | keep ~2.6 s |
-| S03 | Escalation | close-up | ROSA: "Dad!" | 5 s | keep ~2.8 s |
+| S03 | Escalation | close-up | ROSA: "Dad!" | 5 s | keep ~4.7 s (start trim only) |
 | S04 | Escalation | medium | none | 4 s | keep ~2.6 s |
-| S05 | Escalation | medium | JUNE: "Truck. Go!" | 5 s | keep ~2.8 s |
+| S05 | Escalation | medium | JUNE: "Truck. Go!" | 5 s | keep ~4.7 s (start trim only) |
 | S06 | Escalation | wide | none | 4 s | keep ~2.6 s |
-| S07 | TWIST | close-up | DALE: "Come on. Come on!" | 5 s | keep ~3.0 s |
+| S07 | TWIST | close-up | DALE: "Come on. Come on!" | 5 s | keep ~4.7 s (start trim only) |
 | S08 | Escalation | wide | none | 4 s | keep ~2.8 s |
-| S09 | PAYOFF | medium close-up | JUNE: "Dale. The barn!" | 5 s | keep ~2.8 s |
-| S10 | PAYOFF | wide | JUNE: "We held." | 5 s | keep ~3.8 s |
+| S09 | PAYOFF | medium close-up | JUNE: "Dale. The barn!" | 5 s | keep ~4.7 s (start trim only) |
+| S10 | PAYOFF | wide | JUNE: "We held." | 5 s | keep ~4.7 s (start trim only) |
 
 ### S01 · HOOK · medium close-up
 
 - **Dialogue:** JUNE: "They're coming up the road."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.8 s (cut the head before she moves)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** JUNE
 
 **Image Prompt**
@@ -105,7 +105,7 @@ S02 — Dale boards the door. Stylized 3D animated feature-film look, soft round
 
 - **Dialogue:** ROSA: "Dad!"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~2.8 s (cut in on the shatter)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** ROSA
 
 **Image Prompt**
@@ -139,7 +139,7 @@ S04 — Dale drives them back. Stylized 3D animated feature-film look, soft roun
 
 - **Dialogue:** JUNE: "Truck. Go!"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~2.8 s (cut out on the door bang)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** JUNE, ROSA
 
 **Image Prompt**
@@ -173,7 +173,7 @@ S06 — Sprint to the truck. Stylized 3D animated feature-film look, soft rounde
 
 - **Dialogue:** DALE: "Come on. Come on!"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in on the grind)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** DALE
 
 **Image Prompt**
@@ -207,7 +207,7 @@ S08 — Headlights through the horde. Stylized 3D animated feature-film look, so
 
 - **Dialogue:** JUNE: "Dale. The barn!"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~2.8 s (cut out on the brake screech)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** JUNE
 
 **Image Prompt**
@@ -224,7 +224,7 @@ S09 — June sees the barn. Stylized 3D animated feature-film look, soft rounded
 
 - **Dialogue:** JUNE: "We held."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.8 s (hard cut to black on the hug)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** DALE, ROSA, JUNE
 
 **Image Prompt**
@@ -241,4 +241,4 @@ S10 — Dawn on the ridge. Stylized 3D animated feature-film look, soft rounded 
 
 Before assembling, play or scrub every spoken clip (S01, S03, S05, S07, S09, S10). If any letters or a caption are drawn into the picture, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
 
-**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S10 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose the first 0.3 s and last 0.9 s (3.8 s left), so the total runs a little over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `Hold the Line – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.
+**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S10 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose only the first 0.3 s and keep their full end (4.7 s left, so the last word is never cut), so the total runs over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `Hold the Line – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.

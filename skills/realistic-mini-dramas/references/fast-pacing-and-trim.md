@@ -24,7 +24,7 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 
 ## 4. Rhythm patterns
 - Default generation length: **4 s** with no dialogue, **5 s** with dialogue.
-- Trimmed target: **2.5–3.5 s** per shot. Hook and payoff may run to 4 s.
+- Trimmed target: **2.5–3.5 s** per silent shot. Dialogue shots keep their full end, so they run about 4.7 s.
 - Vary framing so cuts feel energetic: ECU → MCU → WS → OTS → CU → ECU…
 - Put a no-dialogue action shot after every one or two dialogue shots.
 - Twist at about 70% of the runtime. The final shot ends on the punchline or cliffhanger.
@@ -39,13 +39,15 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 ## 6. Dead-air trim procedure (VideoExpress timeline)
 
 ### What counts as dead air
+**Dialogue clips: never trim the end.** In any clip with a spoken line, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
+
 - frozen or near-still frames at the start of a clip
-- the "hold" after the action lands or after the last word
-- more than 0.25 s of silence before the first word or after the last word
-- camera settle, slow drift, morphing or a fade at either end
+- silent clips: the "hold" after the action lands
+- more than 0.25 s of silence before the first word
+- camera settle, slow drift, morphing or a fade at the start (and at the end of silent clips)
 
 ### Keep
-- about 0.1 s before the first word and about 0.15 s after the last word
+- about 0.1 s before the first word, and in dialogue clips everything after it, to the clip's end
 - action shots: cut in as the motion starts, cut out on the impact or reaction
 
 ### Caption check (before assembly)
@@ -61,44 +63,44 @@ Each **Zoom in** doubles the scale (seen live: about 20 px per second at the def
 ### Method A: Cut + Delete (most reliable)
 1. Click the ruler at the clip's start. Step forward and watch the preview to find the first good frame.
 2. Click **Cut** (scissors). Right-click the left piece → **Delete**.
-3. Step forward to the last good frame. Click **Cut**. Right-click the right piece → **Delete**.
+3. Silent clips only: step forward to the last good frame. Click **Cut**. Right-click the right piece → **Delete**. Skip this step on dialogue clips.
 4. Click **Auto Align Clips** (`+|+`). Re-read the timeline because positions shift.
 
 ### Method B: Edge drag
-Drag the right edge left by (seconds × PX) px to trim the tail, drag the left edge right by (seconds × PX) px to trim the head, then click **Auto Align Clips** again (trimming leaves a gap). Re-read the clip width after each drag: the new width ÷ PX is the clip's new length. Seen live on 2026-12-18: at about 80.7 px/s, dragging a 5 s clip's right edge 24 px left cut 0.3 s, and the trim carried into the export.
+Drag the right edge left by (seconds × PX) px to trim a silent clip's tail (never a dialogue clip's), drag the left edge right by (seconds × PX) px to trim the head, then click **Auto Align Clips** again (trimming leaves a gap). Re-read the clip width after each drag: the new width ÷ PX is the clip's new length. Seen live on 2026-12-18: at about 80.7 px/s, dragging a 5 s clip's right edge 24 px left cut 0.3 s, and the trim carried into the export.
 
 ### Fallback (can't judge media)
-If audio or motion cannot be inspected, these default amounts are estimates only. They are set so they never cut into a line: the first word lands within the first half-second, and every line ends by about second 4.
+If audio or motion cannot be inspected, these default amounts are estimates only. They are set so they never cut into a line: the first word lands within the first half-second, and dialogue clips keep their whole end.
 
 | Clip | Remove start | Remove end | Result |
 |---|---|---|---|
 | 4 s, no dialogue | 0.5 s = 0.5 × PX | 1.0 s = 1.0 × PX | 2.5 s |
-| 5 s, dialogue | 0.3 s = 0.3 × PX | 0.9 s = 0.9 × PX | 3.8 s |
+| 5 s, dialogue | 0.3 s = 0.3 × PX | none (keep the end) | 4.7 s |
 
-Never go below 1.5 s (1.5 × PX) and never above 4 s. Because they protect the words, blind trims run a little long: a 45 s drama with 10 dialogue and 5 silent shots lands at about 50 s (10 × 3.8 + 5 × 2.5 = 50.5 s) instead of 45. Record every approximate trim in the ledger and say in the delivery that trimming and playback were approximate, not verified.
+Never go below 1.5 s (1.5 × PX). Because they protect the words, blind trims run long: a 45 s drama with 10 dialogue and 5 silent shots lands at about 60 s (10 × 4.7 + 5 × 2.5 = 59.5 s) instead of 45. Record every approximate trim in the ledger and say in the delivery that trimming and playback were approximate, not verified.
 
 ### Final pass
 Click **Auto Align Clips**, play from 0:00, and confirm there are no black frames, no gaps and no frozen holds.
 
-## 7. Worked example: a 45 s target with 15 shots
+## 7. Worked example: 15 shots
 
 | Shot | Type | Generated | Head cut | Tail cut | Final |
 |---|---|---|---|---|---|
-| S01 | hook, dialogue | 5.0 | 0.2 | 0.8 | 4.0 |
+| S01 | hook, dialogue | 5.0 | 0.2 | 0 | 4.8 |
 | S02 | action | 4.0 | 0.5 | 0.9 | 2.6 |
-| S03 | dialogue | 5.0 | 0.3 | 1.4 | 3.3 |
+| S03 | dialogue | 5.0 | 0.3 | 0 | 4.7 |
 | S04 | action | 4.0 | 0.4 | 0.8 | 2.8 |
-| S05 | dialogue | 5.0 | 0.3 | 1.5 | 3.2 |
-| S06 | dialogue | 5.0 | 0.2 | 1.6 | 3.2 |
+| S05 | dialogue | 5.0 | 0.3 | 0 | 4.7 |
+| S06 | dialogue | 5.0 | 0.2 | 0 | 4.8 |
 | S07 | action | 4.0 | 0.6 | 0.9 | 2.5 |
-| S08 | dialogue | 5.0 | 0.3 | 1.5 | 3.2 |
+| S08 | dialogue | 5.0 | 0.3 | 0 | 4.7 |
 | S09 | action | 4.0 | 0.5 | 0.7 | 2.8 |
-| S10 | dialogue | 5.0 | 0.3 | 1.5 | 3.2 |
+| S10 | dialogue | 5.0 | 0.3 | 0 | 4.7 |
 | S11 | twist, action | 4.0 | 0.3 | 0.7 | 3.0 |
-| S12 | dialogue | 5.0 | 0.2 | 1.6 | 3.2 |
+| S12 | dialogue | 5.0 | 0.2 | 0 | 4.8 |
 | S13 | action | 4.0 | 0.5 | 0.8 | 2.7 |
-| S14 | dialogue | 5.0 | 0.3 | 1.5 | 3.2 |
-| S15 | payoff, dialogue | 5.0 | 0.2 | 0.8 | 4.0 |
-| **Total** | | **69.0** | | | **46.9** |
+| S14 | dialogue | 5.0 | 0.3 | 0 | 4.7 |
+| S15 | payoff, dialogue | 5.0 | 0.2 | 0 | 4.8 |
+| **Total** | | **69.0** | | | **59.1** |
 
-About a third of the generated footage is dead air. Cutting it is what makes the drama feel fast.
+Silent shots lose about a third of their footage as dead air. Dialogue shots lose only their start, so no line is cut at the end.

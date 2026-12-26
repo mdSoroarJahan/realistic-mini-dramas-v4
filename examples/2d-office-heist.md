@@ -56,22 +56,22 @@ Create Image with each prompt below (it returns two images: click the chest-up o
 
 | Shot | Role | Framing | Dialogue | Manual Video Length | Trim target |
 |---|---|---|---|---|---|
-| S01 | HOOK | extreme close-up | PIP: "Tonight, we steal the donut." | 5 s | keep ~3.8 s |
+| S01 | HOOK | extreme close-up | PIP: "Tonight, we steal the donut." | 5 s | keep ~4.7 s (start trim only) |
 | S02 | Escalation | close-up | none | 4 s | keep ~2.4 s |
-| S03 | Escalation | medium | DOT: "Cameras down. Ninety seconds." | 5 s | keep ~3.0 s |
+| S03 | Escalation | medium | DOT: "Cameras down. Ninety seconds." | 5 s | keep ~4.7 s (start trim only) |
 | S04 | Escalation | wide | none | 4 s | keep ~2.6 s |
-| S05 | Escalation | medium | PIP: "I'm basically a secret agent." | 5 s | keep ~3.0 s |
+| S05 | Escalation | medium | PIP: "I'm basically a secret agent." | 5 s | keep ~4.7 s (start trim only) |
 | S06 | Escalation | close-up | none | 4 s | keep ~2.4 s |
-| S07 | TWIST | medium | MR. GRANT: "Looking for this, intern?" | 5 s | keep ~3.0 s |
+| S07 | TWIST | medium | MR. GRANT: "Looking for this, intern?" | 5 s | keep ~4.7 s (start trim only) |
 | S08 | Escalation | close-up | none | 4 s | keep ~2.4 s |
-| S09 | PAYOFF | medium | DOT: "Thanks for the distraction." | 5 s | keep ~3.0 s |
-| S10 | PAYOFF | close-up | PIP: "Best. Internship. Ever." | 5 s | keep ~3.8 s |
+| S09 | PAYOFF | medium | DOT: "Thanks for the distraction." | 5 s | keep ~4.7 s (start trim only) |
+| S10 | PAYOFF | close-up | PIP: "Best. Internship. Ever." | 5 s | keep ~4.7 s (start trim only) |
 
 ### S01 · HOOK · extreme close-up
 
 - **Dialogue:** PIP: "Tonight, we steal the donut."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.8 s (cut the head before the lean)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** PIP
 
 **Image Prompt**
@@ -105,7 +105,7 @@ S02 — The golden donut. 2D hand-drawn animation look, clean bold line art, fla
 
 - **Dialogue:** DOT: "Cameras down. Ninety seconds."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in mid-spin)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** DOT
 
 **Image Prompt**
@@ -139,7 +139,7 @@ S04 — Pip crawls under desks. 2D hand-drawn animation look, clean bold line ar
 
 - **Dialogue:** PIP: "I'm basically a secret agent."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in on the drop)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** PIP
 
 **Image Prompt**
@@ -173,7 +173,7 @@ S06 — Pip lifts the dome. 2D hand-drawn animation look, clean bold line art, f
 
 - **Dialogue:** MR. GRANT: "Looking for this, intern?"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in on the lamp click)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** MR. GRANT
 
 **Image Prompt**
@@ -207,7 +207,7 @@ S08 — Pip face-plants. 2D hand-drawn animation look, clean bold line art, flat
 
 - **Dialogue:** DOT: "Thanks for the distraction."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut out as she vanishes into the vent)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** DOT, MR. GRANT
 
 **Image Prompt**
@@ -224,7 +224,7 @@ S09 — Dot snatches the donut. 2D hand-drawn animation look, clean bold line ar
 
 - **Dialogue:** PIP: "Best. Internship. Ever."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.8 s (hard cut to black on the thumbs-up)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** PIP
 
 **Image Prompt**
@@ -241,4 +241,4 @@ S10 — Pip's verdict. 2D hand-drawn animation look, clean bold line art, flat c
 
 Before assembling, play or scrub every spoken clip (S01, S03, S05, S07, S09, S10). If any letters or a caption are drawn into the picture, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
 
-**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S10 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose the first 0.3 s and last 0.9 s (3.8 s left), so the total runs a little over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Donut Job – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.
+**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S10 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose only the first 0.3 s and keep their full end (4.7 s left, so the last word is never cut), so the total runs over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Donut Job – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.

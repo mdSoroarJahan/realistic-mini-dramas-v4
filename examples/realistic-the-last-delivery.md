@@ -56,27 +56,27 @@ Photorealistic cinematic live-action, real people, natural skin texture, shot on
 
 | Shot | Role | Framing | Dialogue | Manual Video Length | Trim target |
 |---|---|---|---|---|---|
-| S01 | HOOK | close-up | NIA: "This package is addressed to me." | 5 s | keep ~4.0 s |
+| S01 | HOOK | close-up | NIA: "This package is addressed to me." | 5 s | keep ~4.7 s (start trim only) |
 | S02 | Escalation | medium | none | 4 s | keep ~2.8 s |
-| S03 | Escalation | close-up | VICTOR: "You were never supposed to deliver it." | 5 s | keep ~3.2 s |
+| S03 | Escalation | close-up | VICTOR: "You were never supposed to deliver it." | 5 s | keep ~4.7 s (start trim only) |
 | S04 | Escalation | extreme close-up | none | 4 s | keep ~2.4 s |
-| S05 | Escalation | medium | NIA: "Then who sent it?" | 5 s | keep ~3.0 s |
+| S05 | Escalation | medium | NIA: "Then who sent it?" | 5 s | keep ~4.7 s (start trim only) |
 | S06 | Escalation | extreme close-up | none | 4 s | keep ~2.4 s |
-| S07 | Escalation | over-the-shoulder | VICTOR: "Kane. The doorman. He's coming up." | 5 s | keep ~3.2 s |
+| S07 | Escalation | over-the-shoulder | VICTOR: "Kane. The doorman. He's coming up." | 5 s | keep ~4.7 s (start trim only) |
 | S08 | Escalation | wide | none | 4 s | keep ~2.8 s |
-| S09 | Escalation | close-up | NIA: "It's calling me." | 5 s | keep ~2.8 s |
-| S10 | TWIST | close-up | VICTOR: "Sorry, Nia. Kane works for me." | 5 s | keep ~3.2 s |
+| S09 | Escalation | close-up | NIA: "It's calling me." | 5 s | keep ~4.7 s (start trim only) |
+| S10 | TWIST | close-up | VICTOR: "Sorry, Nia. Kane works for me." | 5 s | keep ~4.7 s (start trim only) |
 | S11 | Escalation | medium | none | 4 s | keep ~2.4 s |
-| S12 | Escalation | wide | KANE: "Where is she?" | 5 s | keep ~3.0 s |
-| S13 | Escalation | close-up | KANE: "She's got the phone!" | 5 s | keep ~2.8 s |
+| S12 | Escalation | wide | KANE: "Where is she?" | 5 s | keep ~4.7 s (start trim only) |
+| S13 | Escalation | close-up | KANE: "She's got the phone!" | 5 s | keep ~4.7 s (start trim only) |
 | S14 | PAYOFF | medium | none | 4 s | keep ~2.6 s |
-| S15 | PAYOFF | close-up | NIA: "Next delivery: you, Victor." | 5 s | keep ~4.0 s |
+| S15 | PAYOFF | close-up | NIA: "Next delivery: you, Victor." | 5 s | keep ~4.7 s (start trim only) |
 
 ### S01 · HOOK · close-up
 
 - **Dialogue:** NIA: "This package is addressed to me."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~4.0 s (cut the near-frozen first frames; cut right after the last word)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** NIA
 
 **Image Prompt**
@@ -110,7 +110,7 @@ S02 — Victor yanks her inside. Photorealistic cinematic live-action, real peop
 
 - **Dialogue:** VICTOR: "You were never supposed to deliver it."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.2 s (cut the settle after the line)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** VICTOR
 
 **Image Prompt**
@@ -144,7 +144,7 @@ S04 — The box starts buzzing. Photorealistic cinematic live-action, real peopl
 
 - **Dialogue:** NIA: "Then who sent it?"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in on the rip)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** NIA
 
 **Image Prompt**
@@ -178,7 +178,7 @@ S06 — Phone shows the hallway. Photorealistic cinematic live-action, real peop
 
 - **Dialogue:** VICTOR: "Kane. The doorman. He's coming up."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.2 s (cut in on the jerk back)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** VICTOR
 
 **Image Prompt**
@@ -212,7 +212,7 @@ S08 — Kane strides the hallway. Photorealistic cinematic live-action, real peo
 
 - **Dialogue:** NIA: "It's calling me."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~2.8 s (cut the head before the ringtone)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** NIA
 
 **Image Prompt**
@@ -229,7 +229,7 @@ S09 — The phone rings. Photorealistic cinematic live-action, real people, natu
 
 - **Dialogue:** VICTOR: "Sorry, Nia. Kane works for me."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.2 s (cut out right after 'me')
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** VICTOR
 
 **Image Prompt**
@@ -263,7 +263,7 @@ S11 — Nia shoves the table. Photorealistic cinematic live-action, real people,
 
 - **Dialogue:** KANE: "Where is she?"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~3.0 s (cut in on the smash)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** KANE
 
 **Image Prompt**
@@ -280,7 +280,7 @@ S12 — Kane bursts in. Photorealistic cinematic live-action, real people, natur
 
 - **Dialogue:** KANE: "She's got the phone!"
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~2.8 s (cut out on the fist slam)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** KANE
 
 **Image Prompt**
@@ -314,7 +314,7 @@ S14 — Nia hits the alley. Photorealistic cinematic live-action, real people, n
 
 - **Dialogue:** NIA: "Next delivery: you, Victor."
 - **Manual Video Length:** 5 s
-- **Trim target:** keep ~4.0 s (hard cut to black on the smirk)
+- **Trim target:** keep ~4.7 s (trim the start only; keep the full end so the last word is never cut)
 - **Use Consistent Character:** NIA
 
 **Image Prompt**
@@ -331,4 +331,4 @@ S15 — Nia rides with the phone. Photorealistic cinematic live-action, real peo
 
 Before assembling, play or scrub every spoken clip (S01, S03, S05, S07, S09, S10, S12, S13, S15). If any letters or a caption are drawn into the picture, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line: `The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.`
 
-**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S15 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose the first 0.3 s and last 0.9 s (3.8 s left), so the total runs a little over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Last Delivery – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.
+**≡** (top right) → **New**, click **Vertical 9:16** above the preview (the canvas keeps no fixed default after New), then drag S01…S15 from **My AI Videos** onto track 1 in order, by clip title, and click **Auto Align Clips** (the first clip snaps to 00:00, later ones land where dropped). **Zoom in** and measure pixels per second (a 5 s clip's width in pixels ÷ 5; each zoom step doubles the scale, about 160 px/s after three), then trim each clip to its target (Section 7c of PLAYBOOK.md) and click **Auto Align Clips** again. If your browser tool can't play media, use the default trim: no-dialogue clips lose the first 0.5 s and last 1.0 s (2.5 s left); dialogue clips lose only the first 0.3 s and keep their full end (4.7 s left, so the last word is never cut), so the total runs over the target. Play from 0:00 and confirm no gaps or frozen holds. Click **Save**; on a new project the **Save project** dialog asks for the **Project name:**, type `The Last Delivery – Mini Drama`. Then **Export Video** → check **High** / **FullHD** / **mp4** → **Create** (if a **Progress 1/1** box for an earlier export opens instead, click **Close**, never **Stop**, wait about 30 seconds and click **Export Video** again). The file appears in **My Videos** with a download link, hosted for up to 50 days.

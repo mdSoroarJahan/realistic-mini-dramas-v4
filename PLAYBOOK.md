@@ -306,35 +306,37 @@ For Mock Documentary use the ledger's ratio and reviewed clip IDs. Count all gen
 Play the joins muted. Can you point to the instant the listener changes their mind? Then listen across each join for clipped consonants, doubled breaths, changes of voice or ambience. Check that each character sounds the same in every clip (same gender, age, pitch and accent as their VOICE ANCHOR); regenerate a clip whose voice drifts. Check that every key prop keeps the colour, size, shape and hand of its PROP ANCHOR across clips; regenerate a clip whose prop changes. Move the cut within the usable ranges and align again. Never fill a pause with a blank timeline gap.
 
 **Set up the scale first:** click **Zoom in** 1 or 2 times so each clip is wide enough to drag precisely. Each Zoom in doubles the scale (about 20 px/s at the default zoom, 40 after one click, 80 after two, 160 after three), so never assume a fixed figure: **measure it**. Read one clip's width in pixels and divide by its known length in seconds: px per second = clip width ÷ clip seconds. Write that number down as **P**; 0.1 s = P ÷ 10 px. Measure again if you change the zoom. Each **Step forward/backward** press moves the playhead about 0.1 s. You can also click the ruler to jump the playhead, or focus the playhead handle and press Arrow Left/Right (1 px per press).
-"Dead air" is any stretch inside a clip where nothing meaningful happens. Cut it all.
+"Dead air" is any stretch inside a clip where nothing meaningful happens. Cut it all, except at the end of a dialogue clip.
+
+**Dialogue clips: never trim the end.** In any clip with a spoken line, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
 
 **Standard formats only — what counts as dead air:**
 - the opening frames before the motion or the first word starts (AI clips often begin with a near-frozen frame or a slow drift)
-- frames after the action finishes or the last word ends: the "hold", the settle, the stare
-- any silent gap of more than 0.25 s between the cut and the first word, or after the last word
+- silent clips only: frames after the action finishes: the "hold", the settle, the stare
+- any silent gap of more than 0.25 s between the cut and the first word
 - slow-motion drift, camera settling, morphing or a fade at either end
 
 **Standard formats only — how much to keep:**
-- Keep about 0.1 s before the first word and about 0.15 s after the last word. Never cut into a word.
+- Keep about 0.1 s before the first word. In dialogue clips keep everything after the first word, to the clip's end. Never cut into a word.
 - For action shots, cut IN just as the motion starts and cut OUT the instant it lands, on the impact or reaction.
-- Target 2.5–3.5 s per clip, with a hard floor of 1.5 s. The hook (S01) and payoff (last shot) may run to 4 s.
+- Target 2.5–3.5 s per silent clip, with a hard floor of 1.5 s; dialogue clips keep their full length after the start trim. The hook (S01) and payoff (last shot) may run to 4 s.
 
 **Procedure, clip by clip from S01** (Method A, Cut + Delete, is the most reliable):
 1. Click the ruler at the clip's start, then press **Play** or **Step forward** while watching the preview. Find the **first good frame**, at the recorded interview in or where real motion or the first word starts.
 2. Put the playhead exactly there (Step forward/backward to fine-tune) and click **Cut** (scissors). The clip splits at the playhead.
 3. Right-click the small piece on the LEFT of the cut → **Delete**.
-4. Keep stepping forward to the **last good frame**, at the recorded interview out or, for standard shots, where the action lands or the last word ends plus about 0.15 s. Click **Cut**.
+4. **Dialogue clips: skip steps 4–5** and keep the end as generated. Otherwise keep stepping forward to the **last good frame**, at the recorded interview out or, for silent standard shots, where the action lands plus about 0.15 s. Click **Cut**.
 5. Right-click the piece on the RIGHT of the cut → **Delete**.
 6. Click track 1's **Auto Align Clips** to close the gaps.
 7. Move to the next clip. Its start position changed after Auto Align, so re-read the timeline first.
 
-**Method B (edge drag, faster when you know the amounts):** drag the clip's RIGHT edge left by the number of pixels to remove (seconds × P; e.g. at P = 80, 1.0 s = 80 px), then drag its LEFT edge right by the start amount. Click **Auto Align Clips** again after trimming. Re-read the clip's width after each drag to confirm it changed by the expected amount (new width ÷ P = new length). In the live test an edge-drag trim carried into the export.
+**Method B (edge drag, faster when you know the amounts):** drag the clip's RIGHT edge left by the number of pixels to remove (seconds × P; e.g. at P = 80, 1.0 s = 80 px; silent clips only, never on a dialogue clip), then drag its LEFT edge right by the start amount. Click **Auto Align Clips** again after trimming. Re-read the clip's width after each drag to confirm it changed by the expected amount (new width ÷ P = new length). In the live test an edge-drag trim carried into the export.
 
 **Standard formats only.** **If you cannot judge motion or audio** (your browser tool can't play media, or you're unsure), use these default trims as estimates, with Method B at your measured P (pixels = seconds × P):
 - **no-dialogue clip (4 s):** remove the first **0.5 s (0.5 × P px)** and the last **1.0 s (P px)**, leaving 2.5 s
-- **dialogue clip (5 s):** remove the first **0.3 s (0.3 × P px)** and the last **1.0 s (P px)**, leaving 3.7 s
-- never leave a clip shorter than 1.5 s (1.5 × P px) or longer than 4 s
-- Arithmetic for the default 45 s drama (15 shots: about 5 silent, 10 dialogue): 5 × 2.5 + 10 × 3.7 ≈ 50 s. A blind trim lands a few seconds over the target; that is accepted, because cutting deeper without hearing the audio risks cutting words.
+- **dialogue clip (5 s):** remove the first **0.3 s (0.3 × P px)** only; never trim the end. Leaves 4.7 s
+- never leave a clip shorter than 1.5 s (1.5 × P px); a silent clip no longer than 4 s
+- Arithmetic for the default 45 s drama (15 shots: about 5 silent, 10 dialogue): 5 × 2.5 + 10 × 4.7 ≈ 60 s. A blind trim lands a few seconds over the target; that is accepted, because cutting deeper without hearing the audio risks cutting words.
 - Record in the ledger that these trims are approximate, and say in the delivery that playback was not verified. If you cannot trim safely at all, save the project with its clips untrimmed and ask the user to take over the browser for the trim, then continue from the timeline you find.
 
 **Close every gap:** after trimming all clips, click **Auto Align Clips** once more. Then click the ruler at 0:00 and play the whole timeline once. There must be NO black frames, NO empty space between clips and NO frozen holds. If you see one, cut it, delete it and Auto Align again. Check that the total runtime is close to the target length.

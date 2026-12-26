@@ -1,5 +1,6 @@
 # Changes for v1.4.0-rc1 — VideoExpress 4.0
 
+- Dialogue clips are never trimmed at the end: only the start is cut and the tail is kept as generated, so the last word is never clipped. Silent clips still trim both ends. Blind dialogue trim now leaves 4.7 s (a 45 s drama lands near 60 s). Based on dev tests in December 2026 where end trims cut off the final words of lines.
 - Added a fixed VOICE ANCHOR line for every speaking character (gender, age, pitch, texture, pace, accent, attitude, one quirk), chosen to fit the character and pasted word for word after the speaker's name in every clip they speak, never in silent clips. Added a voice-drift check to the edit review. Based on a dev test on 2026-12-24 where short free-form voice words let the same character's voice drift between clips.
 - Added recurring location and background landmark guidance to scene image prompts and image checks, while keeping plain backgrounds for character reference portraits.
 
