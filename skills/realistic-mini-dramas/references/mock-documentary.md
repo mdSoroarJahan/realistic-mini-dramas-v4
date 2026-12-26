@@ -56,7 +56,7 @@ S## | generated seconds / target seconds | who now controls the question
 IN: previous usable frame, gaze, hand, object, operator position
 SAY: one speaker, contact cue, exact short line, pivot word OR no speech
 LISTEN: fact to check, initial guess, delayed visible change
-OUT: first frame the changed intention is legible, motion remaining
+OUT: first frame the changed intention is legible, motion remaining (with speech: never before the end of the last word)
 REVIEW: generation ID, actual in/out or unverified plan, next opening state
 ```
 

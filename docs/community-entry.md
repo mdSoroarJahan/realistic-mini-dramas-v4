@@ -108,7 +108,7 @@ Reference video:
 
 - AI video can still drift: a face, an outfit or a prop may shift between shots. Consistent Character plus the verbatim character descriptions reduce this but don't eliminate it. Regenerate the drifting shot.
 - Dialogue models sometimes add or swap a word, or move the wrong mouth.
-- If the agent's browser tool can't play media, the standard dead-air trim uses a fixed fallback (no-dialogue: −0.5 s start / −1.0 s end; dialogue: −0.3 s / −1.0 s), so a 45 s drama lands near 50 s and the delivery says the trims are approximate. Review the timeline if every millisecond matters. For Mock Documentary preserve uncertain pauses and report unverified cuts.
+- If the agent's browser tool can't play media, the standard dead-air trim uses a fixed fallback (no-dialogue: −0.5 s start / −1.0 s end; dialogue: −0.3 s start only, never the end), so a 45 s drama lands near 60 s and the delivery says the trims are approximate. Review the timeline if every millisecond matters. For Mock Documentary preserve uncertain pauses and report unverified cuts.
 - The video model can draw a garbled subtitle into a spoken clip. The agent scrubs every spoken clip before the edit and regenerates an affected shot once.
 - The app steps were checked in a small full run in the live app on 2026-12-18 (a 3D-style test, two shots, in 9:16 and 16:9, from character image to saved projects and exports). Not yet verified live with this playbook: a full-length drama, Realistic and Mock Documentary.
 - Every image and video generation uses VideoExpress credits.

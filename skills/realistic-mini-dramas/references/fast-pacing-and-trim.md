@@ -33,6 +33,8 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 - One speaker per shot. Name them and say "only [Name] speaks".
 - 8 words max (about 2.5 s spoken fast).
 - The line starts "immediately, within the first half-second".
+- The line ends early too: add `[Name] says the whole line and finishes the last word at least 1 second before the clip ends, then keeps their mouth closed to the last frame.` Never write that the clip "ends on" the line or has "no hold" after it.
+- Before the edit, play the last 1.5 s of every dialogue clip. If the line runs to the final frame or the last word is cut, regenerate that shot once: no trim can bring a word back.
 - Write the line in double quotes, exactly as it should be spoken.
 - Set a fast tone: sharp, clipped, breathless, snapping, urgent.
 
