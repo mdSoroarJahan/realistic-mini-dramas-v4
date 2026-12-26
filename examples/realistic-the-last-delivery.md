@@ -14,7 +14,7 @@
 | Automatically enhance my image prompt | **OFF** |
 | Aspect ratio | **Vertical 9:16** |
 | Target length | **45 s** → 45 ÷ 3 = **15 shots** |
-| Sum of trim targets | **≈ 44.6 s** |
+| Sum of trim targets | **≈ 57.7 s** (over 45 s because dialogue clips keep their full end) |
 | Lipsync HD / Narration | OFF (dialogue comes from the video prompt) |
 | Share this in the public gallery | OFF (uncheck every shot) |
 

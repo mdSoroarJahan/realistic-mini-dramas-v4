@@ -45,7 +45,7 @@ The producer directs a two-person interview, times lines to small physical actio
 | Shots | Image first, then video. Standard 4–5 s clips or planned documentary takes, motion from frame 1, no music, public gallery off |
 | Caption check | Every spoken clip scrubbed for burned-in letters; an affected shot is regenerated once |
 | Edit | **New** (≡ menu), canvas **Vertical 9:16** or requested **Landscape 16:9** for Mock Documentary, clips placed in order on track 1 with **Auto Align Clips** |
-| **Trim** | Remove empty frames and close gaps. In Mock Documentary keep active listening and match each movement across the cut. |
+| **Trim** | Remove empty frames and close gaps. Never trim the end of a clip with dialogue. In Mock Documentary keep active listening and match each movement across the cut. |
 | Export | First **Save** names the project; **Export Video** → High / FullHD at the chosen ratio / MP4 → **Create**, with the link from **My Videos** |
 
 The app steps were checked in a small full run in the live app on 2026-12-18 (a 3D-style test, two shots, in 9:16 and 16:9, from character image to saved projects and exports). Not yet verified live with this playbook: a full-length drama, Realistic and Mock Documentary.

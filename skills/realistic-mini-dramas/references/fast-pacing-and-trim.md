@@ -41,7 +41,7 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 ## 6. Dead-air trim procedure (VideoExpress timeline)
 
 ### What counts as dead air
-**Dialogue clips: never trim the end.** In any clip with a spoken line, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
+**Dialogue clips: never trim the end.** A dialogue clip is any clip with speech, singing, narration or any voice, in every format including Mock Documentary. In any such clip, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
 
 - frozen or near-still frames at the start of a clip
 - silent clips: the "hold" after the action lands
@@ -50,7 +50,7 @@ slowly · gradually · pauses · a beat · a long beat · lingers · takes a mom
 
 ### Keep
 - about 0.1 s before the first word, and in dialogue clips everything after it, to the clip's end
-- action shots: cut in as the motion starts, cut out on the impact or reaction
+- silent action shots: cut in as the motion starts, cut out on the impact or reaction (an action shot with a line is a dialogue clip: cut in only)
 
 ### Caption check (before assembly)
 Play or scrub every spoken clip first. In the live test (2026-12-18) the video model drew a garbled subtitle into one spoken clip, although the prompt ended with `No music. No subtitles. No on-screen text.` If any letters or a caption appear in a clip, regenerate that clip once with the same prompt, the dialogue kept, and this sentence added right after the spoken line:

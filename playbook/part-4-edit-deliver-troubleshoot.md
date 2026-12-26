@@ -39,24 +39,24 @@ For Mock Documentary use the ledger's ratio and reviewed clip IDs. Count all gen
 
 ### 7c. Trim by format
 
-**Mock Documentary.** Use the recorded in/out points instead of the fast timing rules and blind estimates below. Keep a thinking pause while a breath, a searching gaze or an unfinished movement changes the answer. Try 0.6–1.5 s, longer if the change is still unfolding. Remove duplicated motions, empty settling, frozen frames and broken tails of silent clips. In any clip with speech, never trim the end: keep the tail as generated so the last word is never cut. Match one movement across the join and let it happen once. Use the shared scale and Cut/Delete steps below only for unwanted pieces. If media cannot be judged, retain uncertain speech and reactions, mark unverified and give the proposed cuts.
+**Mock Documentary.** Use the recorded in/out points instead of the fast timing rules and blind estimates below, except that a clip with speech is never trimmed at the end: only its in point moves. Keep a thinking pause while a breath, a searching gaze or an unfinished movement changes the answer. Try 0.6–1.5 s, longer if the change is still unfolding. Remove duplicated motions, empty settling, frozen frames and broken tails of silent clips. In any clip with speech, never trim the end: keep the tail as generated so the last word is never cut. Match one movement across the join and let it happen once. Use the shared scale and Cut/Delete steps below only for unwanted pieces. If media cannot be judged, retain uncertain speech and reactions, mark unverified and give the proposed cuts.
 
-Play the joins muted. Can you point to the instant the listener changes their mind? Then listen across each join for clipped consonants, doubled breaths, changes of voice or ambience. Check that each character sounds the same in every clip (same gender, age, pitch and accent as their VOICE ANCHOR); regenerate a clip whose voice drifts. Check that every key prop keeps the colour, size, shape and hand of its PROP ANCHOR across clips; regenerate a clip whose prop changes. Move the cut within the usable ranges and align again. Never fill a pause with a blank timeline gap.
+Play the joins muted. Can you point to the instant the listener changes their mind? Then listen across each join for clipped consonants, doubled breaths, changes of voice or ambience. Check that each character sounds the same in every clip (same gender, age, pitch and accent as their VOICE ANCHOR); regenerate a clip whose voice drifts. Check that every key prop keeps the colour, size, shape and hand of its PROP ANCHOR across clips; regenerate a clip whose prop changes. Move the cut within the usable ranges (only the start of a clip with speech) and align again. Never fill a pause with a blank timeline gap.
 
 **Set up the scale first:** click **Zoom in** 1 or 2 times so each clip is wide enough to drag precisely. Each Zoom in doubles the scale (about 20 px/s at the default zoom, 40 after one click, 80 after two, 160 after three), so never assume a fixed figure: **measure it**. Read one clip's width in pixels and divide by its known length in seconds: px per second = clip width ÷ clip seconds. Write that number down as **P**; 0.1 s = P ÷ 10 px. Measure again if you change the zoom. Each **Step forward/backward** press moves the playhead about 0.1 s. You can also click the ruler to jump the playhead, or focus the playhead handle and press Arrow Left/Right (1 px per press).
 "Dead air" is any stretch inside a clip where nothing meaningful happens. Cut it all, except at the end of a dialogue clip.
 
-**Dialogue clips: never trim the end.** In any clip with a spoken line, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
+**Dialogue clips: never trim the end.** A dialogue clip is any clip with speech, singing, narration or any voice, in every format including Mock Documentary. In any such clip, trim only the start; keep the tail exactly as generated so the last word is never cut. Silent clips trim both ends.
 
 **Standard formats only — what counts as dead air:**
 - the opening frames before the motion or the first word starts (AI clips often begin with a near-frozen frame or a slow drift)
 - silent clips only: frames after the action finishes: the "hold", the settle, the stare
 - any silent gap of more than 0.25 s between the cut and the first word
-- slow-motion drift, camera settling, morphing or a fade at either end
+- slow-motion drift, camera settling, morphing or a fade at the start (and at the end of silent clips only)
 
 **Standard formats only — how much to keep:**
 - Keep about 0.1 s before the first word. In dialogue clips keep everything after the first word, to the clip's end. Never cut into a word.
-- For action shots, cut IN just as the motion starts and cut OUT the instant it lands, on the impact or reaction.
+- For silent action shots, cut IN just as the motion starts and cut OUT the instant it lands, on the impact or reaction. An action shot with a line is a dialogue clip: cut IN only.
 - Target 2.5–3.5 s per silent clip, with a hard floor of 1.5 s; dialogue clips keep their full length after the start trim. The hook (S01) and payoff (last shot) may run to 4 s.
 
 **Procedure, clip by clip from S01** (Method A, Cut + Delete, is the most reliable):
@@ -64,7 +64,7 @@ Play the joins muted. Can you point to the instant the listener changes their mi
 2. Put the playhead exactly there (Step forward/backward to fine-tune) and click **Cut** (scissors). The clip splits at the playhead.
 3. Right-click the small piece on the LEFT of the cut → **Delete**.
 4. **Dialogue clips: skip steps 4–5** and keep the end as generated. Otherwise keep stepping forward to the **last good frame**, at the recorded interview out or, for silent standard shots, where the action lands plus about 0.15 s. Click **Cut**.
-5. Right-click the piece on the RIGHT of the cut → **Delete**.
+5. Silent clips only: right-click the piece on the RIGHT of the cut → **Delete**.
 6. Click track 1's **Auto Align Clips** to close the gaps.
 7. Move to the next clip. Its start position changed after Auto Align, so re-read the timeline first.
 
@@ -77,7 +77,7 @@ Play the joins muted. Can you point to the instant the listener changes their mi
 - Arithmetic for the default 45 s drama (15 shots: about 5 silent, 10 dialogue): 5 × 2.5 + 10 × 4.7 ≈ 60 s. A blind trim lands a few seconds over the target; that is accepted, because cutting deeper without hearing the audio risks cutting words.
 - Record in the ledger that these trims are approximate, and say in the delivery that playback was not verified. If you cannot trim safely at all, save the project with its clips untrimmed and ask the user to take over the browser for the trim, then continue from the timeline you find.
 
-**Close every gap:** after trimming all clips, click **Auto Align Clips** once more. Then click the ruler at 0:00 and play the whole timeline once. There must be NO black frames, NO empty space between clips and NO frozen holds. If you see one, cut it, delete it and Auto Align again. Check that the total runtime is close to the target length.
+**Close every gap:** after trimming all clips, click **Auto Align Clips** once more. Then click the ruler at 0:00 and play the whole timeline once. There must be NO black frames, NO empty space between clips and NO frozen holds. If you see one, cut it, delete it and Auto Align again. Check that the total runtime is close to the target length. It may run over: never trim the end of a dialogue clip to shorten it.
 
 ### 7d. Save and export
 1. Click **Save** (top bar). Because the project was started with **New** (7a step 2), the first Save opens the **Save project** dialog with a **Project name:** field: type `[Title] – Mini Drama` and click **Save**. Use **Save Project As** (the arrow next to Save) only if the arrow is visible and a name must change; it may be hidden at narrow widths. If plain **Save** saves without asking for a name, the editor still held an earlier project (Section 9). Record the project name in the ledger.

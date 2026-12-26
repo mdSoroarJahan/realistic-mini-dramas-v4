@@ -56,7 +56,7 @@ S## | generated seconds / target seconds | who now controls the question
 IN: previous usable frame, gaze, hand, object, operator position
 SAY: one speaker, contact cue, exact short line, pivot word OR no speech
 LISTEN: fact to check, initial guess, delayed visible change
-OUT: first frame the changed intention is legible, motion remaining (with speech: never before the end of the last word)
+OUT: first frame the changed intention is legible, motion remaining (for a clip with speech this is a continuity note only: its end is never trimmed)
 REVIEW: generation ID, actual in/out or unverified plan, next opening state
 ```
 
@@ -69,12 +69,14 @@ REVIEW: generation ID, actual in/out or unverified plan, next opening state
 
 ## Continue from what survived the edit
 
+**Never trim the end of a clip with speech.** Only its start may be trimmed; its end stays exactly as generated so no word is cut. Out points below apply to silent clips; for a clip with speech they only describe the last frame to continue from.
+
 The seven source windows run 30, 15, 17, 20, 8, 18 and 15 seconds. That is 123 seconds of generation for about 88 seconds on screen. The first take used two character pictures and a presenter voice. Takes 2–4 used the selected footage alone. For 5–7 the filmmaker brought face and voice references back alongside the footage. Treat that as a reminder to check drift. VideoExpress uses a different workflow.
 
 1. Render in order. With both actors visible, use the same two saved portrait slots and unchanged Bible lines throughout. Use the playbook fallback if portraits cannot be saved. Keep the same voice descriptors. Generated voices can still vary.
-2. Watch before writing the next still. For example, if a hand begins to withdraw at 5.8 s and the ring changes at 6.4 s, take the clean withdrawal as the out. Describe that exact state in the next image, then continue the movement. Do not repeat the reach. No video extension, cloned voice or source assets are needed.
-3. Compare against the portraits again at the reversal and before the payoff. If there is a mismatch, first look for a clean earlier cut. If a retry is needed, simplify the movement and restore the saved anchors. Combine all corrections in the single allowed retry. Carry forward only the selected version.
-4. Keep useful breaths and corrections. Cut the fraction where an expression resets before a new prompt takes over. A whole silent second can be necessary. A second of identical frozen frames never is.
+2. Watch before writing the next still. For example, if a hand begins to withdraw at 5.8 s and the ring changes at 6.4 s, take the clean withdrawal as the out in a silent clip; a clip with speech keeps its end, so describe its last frame instead. Describe that exact state in the next image, then continue the movement. Do not repeat the reach. No video extension, cloned voice or source assets are needed.
+3. Compare against the portraits again at the reversal and before the payoff. If there is a mismatch, first look for a clean earlier cut (silent clips only: never cut a clip with speech short). If a retry is needed, simplify the movement and restore the saved anchors. Combine all corrections in the single allowed retry. Carry forward only the selected version.
+4. Keep useful breaths and corrections. Cut the fraction where an expression resets before a new prompt takes over, from the start of the next clip, never from the end of a clip with speech. A whole silent second can be necessary. A second of identical frozen frames never is.
 5. Check muted for the instant the listener revises their guess. Listen without watching for changes of room, missing consonants and repeated breaths. Then play the join normally. Confirm no caption, face swap, double hand movement, impossible jump or gap. If playback is unavailable, preserve the uncertain range and disclose the unverified joins.
 
 Use the source for direction only. Invent the people, job, problem, lines and ending. Never import its images, dialogue or voices.

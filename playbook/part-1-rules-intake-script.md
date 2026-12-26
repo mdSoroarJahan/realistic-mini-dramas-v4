@@ -69,7 +69,7 @@ Use **Mock Documentary** for mock documentary, mockumentary, Eschaton-style or t
 
 1. Give two fictional adults one ordinary job they want to finish together. Write what each needs, what gets in the way and the practical thing they try. One person treats an impossible fact as routine. The other wants to be polite. Neither plays a joke.
 2. Map seven turns to one apparent encounter. Enter mid-task → establish a friendly rule → let one detail implicate the interviewer → let them check a single word for a misunderstanding → turn the question back → make them search for a specific memory and fail → return to work with one changed gesture. Write an original premise and ending. A turn can span clips.
-3. Plan N = max(3, round(seconds ÷ 6.5)) clips. Divide target seconds evenly, distribute remaining seconds to the thinking and payoff beats, then set each Manual Video Length to ceil(kept seconds) + 1 for trim room (3–10 s slider). At 45 s keep 6/6/6/7/6/7/7 from 7/7/7/8/7/8/8. At 15 s combine into premise, check, changed action. At 90 s separate questions, listening and replies across 14 clips. Never pad a finished action to fill time.
+3. Plan N = max(3, round(seconds ÷ 6.5)) clips. Divide target seconds evenly, distribute remaining seconds to the thinking and payoff beats, then set each Manual Video Length to ceil(kept seconds) + 1 for trim room (3–10 s slider; the extra second comes off the start, because a clip with speech is never trimmed at the end). At 45 s keep 6/6/6/7/6/7/7 from 7/7/7/8/7/8/8. At 15 s combine into premise, check, changed action. At 90 s separate questions, listening and replies across 14 clips. Never pad a finished action to fill time.
 4. One playable action, zero or one speaker, up to eight words per clip. Time one word to contact with a real object. Give the listener a private question and an observable change of mind. Leave space for a breath, correction or abandoned gesture. Start the next answer promptly once the thought lands. Speak to the person within arm’s reach, with an occasional unfinished phrase. Keep the joke out of the delivery. If the hand has nothing to do, give it a real part of the job.
 5. Keep one operator on one side of the pair. Set screen positions, eyelines, light direction, prop state, two distinct voice descriptions and steady location sound. Prefer a three-quarter two-shot in depth. Let a small reframe follow whoever takes control a fraction late. Reserve lens contact for an intentional break. No punch zooms, coverage montage or music cues.
 
@@ -79,7 +79,7 @@ For a longer scene study see [the directing guide](https://github.com/mdSoroarJa
 
 **Shot math:**
 - Number of shots `N` = target length ÷ 3, rounded (45 s → 15 shots; 30 s → 10; 60 s → 20).
-- Every shot is generated at **4 seconds** (no dialogue) or **5 seconds** (dialogue), then trimmed to about 2.5–3.5 s in the editor.
+- Every shot is generated at **4 seconds** (no dialogue) or **5 seconds** (dialogue), then trimmed in the editor: silent shots to about 2.5–3.5 s; dialogue shots lose only their start and keep their full end (about 4.7 s).
 
 **Story structure (fast-paced, no filler):**
 - **S01 = HOOK.** Open in the middle of the most dramatic moment: a shocking line, a threat, a reveal or a question. No setup shot, no establishing landscape, no walking in.

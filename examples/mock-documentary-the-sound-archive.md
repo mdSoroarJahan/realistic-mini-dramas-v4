@@ -40,11 +40,11 @@ Use Consistent Character with those same two saved photos for every shot. Stay o
 | S06 | 31–38 | 8 | 7 | Len | Help her finish the interview without answering |
 | S07 | 38–45 | 8 | 7 | Neither | Decide whether the sound still qualifies |
 
-Generate **52 s** for a planned **45 s** cut. Each extra second is flexible trim room. Review the actual ending before making the next image. Adapt its opening pose if the selected take differs. Record each ID and actual in/out in the production ledger. These are prompt targets, not measured render times.
+Generate **52 s** for a planned **45 s** cut. Each extra second is trim room at the start of the clip: a clip with speech is never trimmed at the end. Review the actual ending before making the next image. Adapt its opening pose if the selected take differs. Record each ID and actual in/out in the production ledger. These are prompt targets, not measured render times.
 
 ### Timing the performance
 
-Times below are local to the intended edit of each clip. Use them to direct rhythm. If a generated gesture lands a little early, cut with it. Never stretch a stare to meet the table.
+Times below are local to the intended edit of each clip. Use them to direct rhythm. If a generated gesture lands a little early, cut with it at the start of the clip; never trim the end of a clip with speech. Never stretch a stare to meet the table.
 
 | Clip | Opening | Turn | Last useful movement |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Photorealistic observational documentary, available light, natural skin texture,
 S01 — A rule worth checking. Photorealistic observational documentary, available light, natural skin texture, eye-level handheld digital camera, 35 mm perspective, vertical 9:16. Follow Nia’s last half step, settling at her eye height. As her thumb meets the wood, only Nia, warm quick alto with soft endings, asks Len, “You only keep sounds nobody makes anymore?” On “only” she checks the drawer, returning her eyes to him on “anymore”. Len silently checks the example he picked and rests two fingers on the cassette. A little sleeve rustle. Keep faces, clothing and drawer identical to the image. Clear close location audio, low steady ventilation and distant traffic. No music. No subtitles. No on-screen text.
 ```
 
-**Edit.** Cut once his fingers settle. Her thumb stays on the rim, his eyes on the tape.
+**Edit.** Keep the end as generated (this clip has speech); it should finish once his fingers settle. Her thumb stays on the rim, his eyes on the tape.
 
 ## S02 — An example close to home
 
@@ -108,7 +108,7 @@ Photorealistic observational documentary, available light, natural skin texture,
 S03 — Which laugh. Photorealistic observational documentary, available light, natural skin texture, eye-level handheld digital camera, 35 mm perspective, vertical 9:16. As Nia’s thumb slides to the corner, only Nia, warm quick alto with soft endings, asks, “My interview laugh?” She gives “interview” a little extra care, offering Len an easy correction. Her eyes rise to his. Len silently checks which laugh she means, lips closed. His head tilts a fraction, the tape stays put. Keep both eyes sharp, no push in. Keep faces, clothing and drawer identical to the image. Clear close location audio, low steady ventilation and distant traffic. No music. No subtitles. No on-screen text.
 ```
 
-**Edit.** Leave room for the small delayed head tilt. Cut on eye contact, tape still raised.
+**Edit.** Leave room for the small delayed head tilt. Keep the end as generated (this clip has speech); it should finish on eye contact, tape still raised.
 
 ## S04 — An honest question
 
@@ -144,7 +144,7 @@ Photorealistic observational documentary, available light, natural skin texture,
 S05 — The wrong memory. Photorealistic observational documentary, available light, natural skin texture, eye-level handheld digital camera, 35 mm perspective, vertical 9:16. Nia taps the wood once as only Nia, warm quick alto with soft endings, answers, “Sunday. Oh. That was for the photo.” She starts certain, then catches herself holding the same small posed smile. On “photo” it releases. Len silently waits for a better date, keeping the cassette perfectly still. Hold the framing. Dry fingertip tap. Keep faces, clothing and drawer identical to the image. Clear close location audio, low steady ventilation and distant traffic. No music. No subtitles. No on-screen text.
 ```
 
-**Edit.** Keep the failed smile through its release. Cut when her eyes drop to the tape.
+**Edit.** Keep the failed smile through its release. Keep the end as generated (this clip has speech); it should finish as her eyes drop to the tape.
 
 ## S06 — Leave it open
 
@@ -162,7 +162,7 @@ Photorealistic observational documentary, available light, natural skin texture,
 S06 — Leave it open. Photorealistic observational documentary, available light, natural skin texture, eye-level handheld digital camera, 35 mm perspective, vertical 9:16. Len lowers the tape vertically. As its base meets the wood, only Len, low unhurried baritone with a slight rasp, murmurs, “We can leave the drawer open.” He keeps two fingers on the tape to spare her a decision. Nia silently tries to recover her professional expression. Her eyes find him, a breath catches, lips still closed. Stay with her without zooming. A soft plastic tick. Keep faces, clothing and drawer identical to the image. Clear close location audio, low steady ventilation and distant traffic. No music. No subtitles. No on-screen text.
 ```
 
-**Edit.** Keep the held breath. Cut before it escapes. The tape stands in the open drawer, still between Len’s fingers.
+**Edit.** Keep the held breath. Keep the end as generated (this clip has speech). The tape stands in the open drawer, still between Len’s fingers.
 
 ## S07 — Withdrawn from the collection
 
@@ -185,6 +185,6 @@ S07 — Withdrawn from the collection. Photorealistic observational documentary,
 ## Review and export
 
 - Check each spoken clip for reversed voices and burned-in captions before moving on. For a caption, keep the line and insert “The words are heard only, never shown: no captions, no subtitles, no lettering anywhere in the frame.” immediately after it. Combine corrections within the one permitted retry.
-- In a new project select the planned canvas. Place the selected takes in order on track 1, Auto Align Clips, cut to the observed ranges, then align again. No transitions. If playback is unavailable, preserve uncertain ranges and flag the proposed edit.
+- In a new project select the planned canvas. Place the selected takes in order on track 1, Auto Align Clips, cut to the observed ranges (only the start of a clip with speech; its end stays as generated), then align again. No transitions. If playback is unavailable, preserve uncertain ranges and flag the proposed edit.
 - Watch S04–S05 muted. The first sign she has an answer should come before the change of mind. Listen through S06–S07. One intake of breath leads to one snort. If Len starts lifting before the sound, use a later start for the lift or retry within budget. The drawer stays open throughout.
 - Save as **The Sound Archive – Mini Drama**. Export High / FullHD / MP4 at the selected ratio. Report actual duration, playback status and the verified My Videos link when ready.
